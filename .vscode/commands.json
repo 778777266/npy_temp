@@ -1,0 +1,14 @@
+[
+  {
+    "label": "git add .",
+    "command": "git add ."
+  },
+  {
+    "label": "git commit -m -'x'",
+    "command": "git commit -m -'x'"
+  },
+  {
+    "label": "git push",
+    "command": "git push"
+  }
+]
