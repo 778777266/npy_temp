@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# VS Code
+.vscode/
